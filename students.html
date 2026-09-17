@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Management</h1>
+
+    <!-- Add Student Form -->
+    <div class="student-form">
+
+        <input type="text" id="studentName" placeholder="Student Name">
+
+        <input type="text" id="rollNumber" placeholder="Roll Number">
+
+        <input type="text" id="department" placeholder="Department">
+
+        <button onclick="addStudent()">Add Student</button>
+
+    </div>
+
+    <!-- Student Table -->
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll Number</th>
+                <th>Department</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+        </tbody>
+
+    </table>
+
+    <script src="student.js"></script>
+
+</body>
+</html>
