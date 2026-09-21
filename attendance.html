@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard</title>
+    <title>Mark Attendance</title>
 </head><body><!-- Sidebar -->
 <aside class="sidebar">
 
@@ -47,28 +47,106 @@
     <!-- Page Heading -->
     <section class="page-header">
 
-        <h1>Dashboard</h1>
+        <h1>Mark Attendence</h1>
 
         <p>
-            Home &nbsp; › &nbsp; Dashboard
+            Home &nbsp; › &nbsp; Mark Attendance
         </p>
 
     </section>
 
 
-    <!-- Dashboard Content -->
+    <!-- Attendance Content -->
     <section>
 
-        <h2>Welcome to Student Attendance Management System</h2>
+        <h2>student List</h2>
 
-        <p>Use the options below to manage student attendance.</p>
+        <p>Date:<input type="date"></p>
 
-        <button id="studentsBtn">Students</button>
+        <p>Subject:<input type="text"placeholder="Enter Subject"></p>
 
-        <button id="attendanceBtn">Mark Attendance</button>
+        <table border="1">
 
-        <button id="reportsBtn">Reports</button>
+        <thead>
+        <tr>
+             <th>Roll No</th>
+             <th>Student Name</th>
+             <th>Attendence</th>
+        </tr>
+        </thead>
 
+        <tbody>
+
+        <tr>
+             <td>101</td>
+             <td>Geetha R</td>
+             <td>
+                <input type="radio"
+                name="student101" value="Present">
+                Present
+
+                <input type="radio"
+                name="student101" value="Absent">
+                Absent
+             </td>
+        </tr>
+
+        </tr>
+            <td>102</td>
+            <td>Priya S</td>
+            <td>
+                <input type="radio"
+                name="student102" value="Present">
+                Present
+
+                <input type="radio"
+                name="student102" value="Absent">
+                Absent
+            </td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Arun K</td>
+            <td>
+                <input type="radio"
+                name="student103" value="Present">
+                Present
+
+                <input type="radio"
+                name="student103" value="Absent">
+                Absent
+            </td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Vijay M</td>
+            <td>
+                 <input type="radio"
+                 name="student104" value="Present">
+                 Present
+
+                 <input type="radio"
+                 name="student104" value="Absent">
+                 Absent
+            </td>
+        </tr>
+
+        </tbody>
+
+        </table>
+
+        <br>
+
+        <button id="submitAttendance">
+        Submit Attendance
+        </button>
+
+        <button id="resetBtn">
+        Reset
+        </button>
+        
     </section>
 
 
@@ -82,6 +160,6 @@
 
 
 <!-- JavaScript -->
-<script src="js/dashboard.js"></script>
+<script src="attendance.js"></script>
 
 </body></html>
