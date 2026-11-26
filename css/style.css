@@ -22,7 +22,61 @@ button {
     border-radius: 6px;
     cursor: pointer;
 }
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
 
+.login-container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-container input {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.login-container button {
+    width: 100%;
+    background: #6c63ff;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #6c63ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .login-container {
+        width: 90%;
+        margin: 50px auto;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
 input {
     padding: 10px;
     border: 1px solid #ccc;
